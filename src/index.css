@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+.btn:active {
+  background-color: #DB6151;
+}
+
+::selection {
+  background-color: rgb(158, 158, 255);
+  color: #000;
+}
